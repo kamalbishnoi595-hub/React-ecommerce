@@ -77,6 +77,7 @@ const Admin = () => {
       }
       return (
         <div className="p-10">
+          <h1>hello</h1>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {profiles.map((item, index) => (
               <div
